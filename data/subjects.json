@@ -1,0 +1,9 @@
+{
+  "subjects": [
+    {
+      "id": "xsx",
+      "name": "习思想",
+      "file": "data/banks/xsx.json"
+    }
+  ]
+}
